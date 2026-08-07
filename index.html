@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>El Bosque de Hans | Centro de Estimulación Temprana, Prekínder y Guardería en Chorrillos</title>
+
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Work+Sans:wght@500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+<!-- AOS CSS (Animaciones al Scroll) -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+            "background": "#fef7ff",
+            "inverse-surface": "#430585",
+            "secondary-fixed-dim": "#88d982",
+            "surface-container-highest": "#eddcff",
+            "on-secondary": "#ffffff",
+            "outline": "#7e775f",
+            "on-tertiary-fixed": "#001c3a",
+            "on-secondary-container": "#217128",
+            "tertiary-fixed": "#d4e3ff",
+            "on-primary-container": "#705e00",
+            "tertiary-fixed-dim": "#a5c8ff",
+            "secondary": "#1b6d24",
+            "on-surface": "#280056",
+            "on-error": "#ffffff",
+            "surface-bright": "#fef7ff",
+            "surface-tint": "#705d00",
+            "surface-container": "#f5e9ff",
+            "error": "#ba1a1a",
+            "tertiary-container": "#c6dbff",
+            "inverse-primary": "#e9c400",
+            "outline-variant": "#d0c6ab",
+            "inverse-on-surface": "#f8edff",
+            "secondary-fixed": "#a3f69c",
+            "primary-container": "#ffd700",
+            "on-tertiary-fixed-variant": "#004786",
+            "on-error-container": "#93000a",
+            "primary": "#705d00",
+            "surface-variant": "#eddcff",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-fixed-variant": "#544600",
+            "on-primary": "#ffffff",
+            "primary-fixed": "#ffe16d",
+            "on-secondary-fixed-variant": "#005312",
+            "on-tertiary-container": "#005fb0",
+            "on-surface-variant": "#4d4732",
+            "surface-dim": "#e6d2ff",
+            "surface-container-low": "#faf0ff",
+            "secondary-container": "#a0f399",
+            "on-secondary-fixed": "#002204",
+            "surface": "#fef7ff",
+            "on-background": "#280056",
+            "error-container": "#ffdad6",
+            "on-tertiary": "#ffffff",
+            "primary-fixed-dim": "#e9c400",
+            "on-primary-fixed": "#221b00",
+            "surface-container-high": "#f1e3ff",
+            "tertiary": "#005faf"
+        },
+        "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+        },
+        "fontFamily": {
+            "body": ["Be Vietnam Pro", "sans-serif"],
+            "headline": ["Plus Jakarta Sans", "sans-serif"],
+            "label": ["Work Sans", "sans-serif"]
+        }
+      }
+    }
+  }
+</script>
+<style>
+    html, body {
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+        position: relative;
+        font-family: 'Be Vietnam Pro', sans-serif;
+        background-color: #fef7ff;
+        color: #280056;
+    }
+    h1, h2, h3, h4, h5, h6, .font-headline {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .fill-icon {
+        font-variation-settings: 'FILL' 1;
+    }
+    .bounce-hover:hover {
+        transform: translateY(-4px);
+        transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    .bg-pattern-dots {
+        background-image: radial-gradient(#ffd700 2px, transparent 2px);
+        background-size: 24px 24px;
+    }
+    details > summary::-webkit-details-marker {
+        display: none;
+    }
+    @media (max-width: 767px) {
+        #menu-btn {
+            display: flex !important;
+            position: fixed !important;
+            right: 16px !important;
+            top: 20px !important;
+            z-index: 99999 !important;
+        }
+    }
+</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-primary-container selection:text-on-primary-container pt-[88px]">
+
+<!-- WhatsApp Flotante Directo -->
+<a href="https://wa.me/51936132543?text=Hola%20El%20Bosque%20de%20Hans,%20quisiera%20solicitar%20informaci%C3%B3n%20sobre%20las%20vacantes." target="_blank" aria-label="WhatsApp El Bosque de Hans" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-16 h-16 rounded-full shadow-2xl hover:scale-110 transition-transform z-50 flex items-center justify-center animate-bounce">
+    <svg class="w-9 h-9" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.183-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.765-5.77zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.423-.101.827z"/></svg>
+</a>
+
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-surface-container-highest shadow-sm px-6 md:px-12 py-3 h-[88px] flex justify-between items-center max-w-[1440px] mx-auto left-0 right-0">
+    <!-- Logo e Isotipo -->
+    <a class="flex items-center gap-3 group" href="#inicio">
+        <img src="img/logo.jpg" alt="Logo El Bosque de Hans" class="h-20 w-30 rounded-full object-cover border-2 border-primary/20 transition-transform group-hover:scale-105" />
+        <div class="flex flex-col">
+            <span class="font-headline font-extrabold text-primary text-xl md:text-2xl leading-tight tracking-tight">El Bosque de Hans</span>
+            <span class="font-label text-[11px] font-semibold text-secondary tracking-wider">Diversión y magia en cada rincón</span>
+        </div>
+    </a>
+
+    <!-- Menú Escritorio -->
+    <div class="hidden md:flex items-center gap-6 lg:gap-8 font-label text-xs font-semibold uppercase tracking-wider text-on-surface-variant">
+        <a class="hover:text-secondary transition-colors py-1" href="#inicio">Inicio</a>
+        <a class="hover:text-secondary transition-colors py-1" href="#programas">Programas</a>
+        <a class="hover:text-secondary transition-colors py-1" href="#verano">Verano 2026</a>
+        <a class="hover:text-secondary transition-colors py-1" href="#nosotros">Nosotros</a>
+        <a class="hover:text-secondary transition-colors py-1" href="#galeria">Galería</a>
+        <a class="hover:text-secondary transition-colors py-1" href="#contacto">Contacto</a>
+    </div>
+
+    <!-- Botón de Acción Escritorio -->
+    <div class="hidden lg:flex items-center gap-4">
+        <a href="https://wa.me/51936132543?text=Hola,%20deseo%20reservar%20una%20visita%20a%20El%20Bosque%20de%20Hans." target="_blank" class="flex items-center gap-2 bg-primary-container text-on-primary-container px-6 py-3 rounded-full font-label text-xs uppercase font-bold tracking-wider bounce-hover shadow-sm hover:shadow-md transition-all">
+            <span class="material-symbols-outlined text-base">event</span>
+            Agenda tu Visita
+        </a>
+    </div>
+
+    <!-- Botón Menú Móvil -->
+    <button id="menu-btn" aria-label="Menú Principal" type="button" class="md:hidden text-on-surface p-2 focus:outline-none">
+        <span class="material-symbols-outlined text-3xl pointer-events-none">menu</span>
+    </button>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-surface shadow-2xl border-b border-outline-variant px-8 py-8 flex-col space-y-4 z-40">
+        <a class="mobile-link font-label font-bold text-sm uppercase tracking-wider text-secondary" href="#inicio">Inicio</a>
+        <a class="mobile-link font-label font-bold text-sm uppercase tracking-wider text-secondary" href="#programas">Nuestros Programas</a>
+        <a class="mobile-link font-label font-bold text-sm uppercase tracking-wider text-secondary" href="#verano">Taller de Verano 2026</a>
+        <a class="mobile-link font-label font-bold text-sm uppercase tracking-wider text-secondary" href="#nosotros">¿Por qué elegirnos?</a>
+        <a class="mobile-link font-label font-bold text-sm uppercase tracking-wider text-secondary" href="#galeria">Galería de Fotos</a>
+        <a class="mobile-link font-label font-bold text-sm uppercase tracking-wider text-secondary" href="#contacto">Ubicación y Contacto</a>
+        <a class="mobile-link inline-block w-full text-center bg-[#25D366] text-white font-label text-xs uppercase tracking-widest py-3.5 rounded-full shadow font-bold" href="https://wa.me/51936132543">
+            Contactar por WhatsApp
+        </a>
+    </div>
+</nav>
+
+<main class="w-full">
+
+<!-- ================= HERO SECTION ================= -->
+<header class="relative pt-12 pb-16 md:pt-20 md:pb-24 px-6 md:px-12 overflow-hidden bg-gradient-to-br from-surface-container-lowest via-surface to-surface-container-low" id="inicio">
+<div class="absolute inset-0 bg-pattern-dots opacity-20 pointer-events-none"></div>
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+    
+    <div class="flex flex-col items-start gap-6" data-aos="fade-down" data-aos-duration="1000">
+        <div class="inline-flex items-center gap-2 bg-secondary-container text-on-secondary-container px-4 py-2 rounded-full font-label text-xs font-bold uppercase tracking-wider shadow-sm">
+            <span class="material-symbols-outlined text-base fill-icon">stars</span>
+            <span>¡Matrículas y Vacantes Abiertas 2026!</span>
+        </div>
+
+        <h1 class="font-headline text-4xl sm:text-5xl lg:text-6xl font-extrabold text-on-background leading-tight">
+            Donde tu pequeño <span class="text-secondary relative whitespace-nowrap">juega,<svg class="absolute -bottom-2 left-0 w-full h-3 text-primary-container opacity-60" preserveaspectratio="none" viewbox="0 0 100 10"><path d="M0 5 Q 50 15 100 5" fill="none" stroke="currentColor" stroke-width="4"></path></svg></span> aprende y crece feliz
+        </h1>
+
+        <p class="font-body text-base md:text-lg text-on-surface-variant max-w-lg leading-relaxed">
+            En <strong>El Bosque de Hans</strong> tenemos el juego como herramienta principal de aprendizaje. Nuestras maestras trabajan con amor y dedicación brindando confianza a niños y padres.
+        </p>
+
+        <div class="p-4 bg-surface-container-lowest rounded-2xl border border-secondary/30 shadow-sm flex items-center gap-4 max-w-lg">
+            <span class="material-symbols-outlined text-secondary text-3xl shrink-0 fill-icon">child_care</span>
+            <div>
+                <p class="font-headline font-bold text-sm text-secondary">Estimulación Temprana, PreKínder y Guardería</p>
+                <p class="font-body text-xs text-on-surface-variant">Atención cálida e integral para pequeños de 3 meses a 3 años.</p>
+            </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4 w-full sm:w-auto pt-2">
+            <a class="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-[#25D366] text-white px-8 py-4 rounded-full font-label text-xs font-bold uppercase tracking-widest bounce-hover shadow-lg transition-all" href="https://wa.me/51936132543?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20sobre%20las%20vacantes%20para%20mi%20peque%C3%B1o." target="_blank">
+                <span class="material-symbols-outlined text-lg">send</span>
+                Escríbenos al WhatsApp
+            </a>
+            <a class="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-transparent text-secondary border-2 border-secondary px-8 py-3.5 rounded-full font-label text-xs font-bold uppercase tracking-widest bounce-hover hover:bg-secondary/5 transition-all" href="#programas">
+                Ver Programas
+            </a>
+        </div>
+    </div>
+
+    <!-- Imagen Principal de Portada -->
+    <div class="relative w-full aspect-square md:aspect-[4/3] flex items-center justify-center" data-aos="zoom-in-down" data-aos-duration="1100">
+        <div class="absolute inset-0 bg-primary-container/30 rounded-full blur-3xl transform scale-90 -z-10"></div>
+        <img alt="Fotografía de la clase modelo y actividades en El Bosque de Hans" class="w-full h-full object-cover rounded-3xl shadow-2xl border-4 border-surface z-10 bounce-hover" src="img/hero.jpg"/>
+    </div>
+</div>
+</header>
+
+<!-- ================= PROGRAMAS EDUCATIVOS (BENTO GRID) ================= -->
+<section class="py-20 px-6 md:px-12 bg-surface-container-lowest relative z-20" id="programas">
+<div class="max-w-[1440px] mx-auto space-y-12">
+    
+    <div class="text-center max-w-2xl mx-auto space-y-3" data-aos="fade-up">
+        <span class="font-label text-xs font-bold uppercase tracking-widest text-secondary">Aprender Jugando</span>
+        <h2 class="font-headline text-3xl sm:text-5xl font-extrabold text-on-background">Nuestros Programas</h2>
+        <p class="font-body text-sm text-on-surface-variant">Experiencias sensoriales y dinámicas para potenciar habilidades cognitivas, emocionales y de lenguaje.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Estimulación Temprana -->
+        <div class="bg-surface rounded-3xl p-8 shadow-sm border-t-4 border-secondary hover:shadow-md transition-all flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+            <div class="space-y-4">
+                <div class="w-14 h-14 rounded-2xl bg-secondary-container flex items-center justify-center text-on-secondary-container">
+                    <span class="material-symbols-outlined text-3xl fill-icon">child_care</span>
+                </div>
+                <span class="inline-block bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label text-xs font-bold">De 3 meses a 3 años</span>
+                <h3 class="font-headline text-2xl font-bold text-on-background">Estimulación Temprana</h3>
+                <p class="font-body text-xs text-on-surface-variant leading-relaxed">
+                    Acompañamos a tu bebé en las etapas más especiales de su crecimiento. Fomentamos el desarrollo sensorial, motriz, coordinación y habilidades sociales.
+                </p>
+                <ul class="space-y-2 font-body text-xs text-on-surface pt-2">
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm fill-icon">check_circle</span> Despertar sensorial y motricidad amplia</li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm fill-icon">check_circle</span> Fortalecimiento de la autoconfianza</li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm fill-icon">check_circle</span> Desarrollo emocional y socioafectivo</li>
+                </ul>
+            </div>
+            <a href="https://wa.me/51936132543?text=Hola,%20deseo%20consultar%20por%20el%20programa%20de%20*Estimulaci%C3%B3n%20Temprana*." target="_blank" class="mt-8 block text-center w-full py-3.5 rounded-full border-2 border-secondary text-secondary font-label text-xs uppercase font-bold tracking-wider hover:bg-secondary hover:text-white transition-colors">
+                Consultar Horarios
+            </a>
+        </div>
+
+        <!-- PreKínder -->
+        <div class="bg-surface rounded-3xl p-8 shadow-sm border-t-4 border-tertiary hover:shadow-md transition-all flex flex-col justify-between" data-aos="fade-up" data-aos-delay="250">
+            <div class="space-y-4">
+                <div class="w-14 h-14 rounded-2xl bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+                    <span class="material-symbols-outlined text-3xl fill-icon">school</span>
+                </div>
+                <span class="inline-block bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label text-xs font-bold">1 año 10 meses a 3 años</span>
+                <h3 class="font-headline text-2xl font-bold text-on-background">Programa de PreKínder</h3>
+                <p class="font-body text-xs text-on-surface-variant leading-relaxed">
+                    Brindamos un espacio seguro y divertido donde los niños desarrollan autonomía, hábitos de atención y bases para la lectoescritura sin frustración.
+                </p>
+                <ul class="space-y-2 font-body text-xs text-on-surface pt-2">
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-tertiary text-sm fill-icon">check_circle</span> Preparación de motricidad fina para el lápiz</li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-tertiary text-sm fill-icon">check_circle</span> Estimulación específica del lenguaje</li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-tertiary text-sm fill-icon">check_circle</span> Socialización e independencia temprana</li>
+                </ul>
+            </div>
+            <a href="https://wa.me/51936132543?text=Hola,%20deseo%20consultar%20por%20el%20programa%20de%20*PreK%C3%ADnder*." target="_blank" class="mt-8 block text-center w-full py-3.5 rounded-full border-2 border-tertiary text-tertiary font-label text-xs uppercase font-bold tracking-wider hover:bg-tertiary hover:text-white transition-colors">
+                Ver Vacantes PreKínder
+            </a>
+        </div>
+
+        <!-- Taller Mini Chef -->
+        <div class="bg-surface rounded-3xl p-8 shadow-sm border-t-4 border-primary-container hover:shadow-md transition-all flex flex-col justify-between" data-aos="fade-up" data-aos-delay="400">
+            <div class="space-y-4">
+                <div class="w-14 h-14 rounded-2xl bg-primary-container flex items-center justify-center text-on-primary-container">
+                    <span class="material-symbols-outlined text-3xl fill-icon">cooking</span>
+                </div>
+                <span class="inline-block bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label text-xs font-bold">Talleres Dinámicos</span>
+                <h3 class="font-headline text-2xl font-bold text-on-background">Taller Mini Chef</h3>
+                <p class="font-body text-xs text-on-surface-variant leading-relaxed">
+                    Sesiones especiales e inmersivas que estimulan varios sentidos al mismo tiempo, aprendiendo recetas sencillas de manera divertida.
+                </p>
+                <ul class="space-y-2 font-body text-xs text-on-surface pt-2">
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm fill-icon">check_circle</span> Potencia creatividad e imaginación</li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm fill-icon">check_circle</span> Trabajo en equipo y paciencia</li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm fill-icon">check_circle</span> Desarrollo de hábitos de autonomía</li>
+                </ul>
+            </div>
+            <a href="https://wa.me/51936132543?text=Hola,%20deseo%20informaci%C3%B3n%20del%20taller%20de%20*Mini%20Chef*." target="_blank" class="mt-8 block text-center w-full py-3.5 rounded-full bg-primary-container text-on-primary-container font-label text-xs uppercase font-bold tracking-wider hover:opacity-90 transition-opacity">
+                Inscribir a Mini Chef
+            </a>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ================= DESTACADO TALLER DE VERANO ================= -->
+<section class="py-20 px-6 md:px-12 bg-primary-container relative overflow-hidden" id="verano">
+<div class="max-w-[1440px] mx-auto bg-surface rounded-3xl shadow-xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-12 relative z-10">
+    
+    <div class="w-full md:w-1/2 rounded-2xl overflow-hidden shadow-md" data-aos="flip-left" data-aos-duration="1000">
+        <img alt="Afiche oficial Taller de Verano El Bosque de Hans" class="w-full h-auto object-cover" src="img/taller.jpg"/>
+    </div>
+
+    <div class="w-full md:w-1/2 flex flex-col items-start gap-4" data-aos="zoom-in-left" data-aos-delay="200">
+        <span class="inline-block bg-error-container text-on-error-container px-3 py-1 rounded-full font-label text-xs font-bold">¡Vacantes Limitadas - Pago Único!</span>
+        <h2 class="font-headline text-3xl md:text-5xl font-extrabold text-on-surface leading-tight">PreKínder: Taller de Verano 2026</h2>
+        <p class="font-body text-sm text-on-surface-variant leading-relaxed">
+            Del <strong>5 de Enero al 16 de Febrero</strong>. Un programa completo diseñado para que los niños disfruten sus mañanas mientras exploran sus habilidades físicas y cognitivas.
+        </p>
+
+        <!-- Tarjetas de Información Taller -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 w-full pt-2 font-body text-xs">
+            <div class="bg-surface-container-low p-3 rounded-xl flex items-center gap-3">
+                <span class="material-symbols-outlined text-secondary text-2xl fill-icon">schedule</span>
+                <div>
+                    <strong class="block font-headline text-sm text-on-surface">Horario</strong>
+                    <span class="text-on-surface-variant">Lunes a viernes (9:00 a 12:00)</span>
+                </div>
+            </div>
+            <div class="bg-surface-container-low p-3 rounded-xl flex items-center gap-3">
+                <span class="material-symbols-outlined text-secondary text-2xl fill-icon">payments</span>
+                <div>
+                    <strong class="block font-headline text-sm text-on-surface">Inversión Especial</strong>
+                    <span class="text-on-surface-variant">S/ 450.00 (Incluye Materiales)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="pt-2 w-full">
+            <strong class="block font-headline text-xs font-bold uppercase tracking-wider text-secondary mb-2">Actividades Incluidas:</strong>
+            <div class="flex flex-wrap gap-2 font-body text-xs font-semibold text-on-surface">
+                <span class="bg-surface-container px-3 py-1 rounded-md">Psicomotricidad</span>
+                <span class="bg-surface-container px-3 py-1 rounded-md">Área Cognitiva</span>
+                <span class="bg-surface-container px-3 py-1 rounded-md">Estimulación Sensorial</span>
+                <span class="bg-surface-container px-3 py-1 rounded-md">Ballet & Karate</span>
+                <span class="bg-surface-container px-3 py-1 rounded-md">Mini-Chef</span>
+                <span class="bg-surface-container px-3 py-1 rounded-md">Manitos Creativas</span>
+            </div>
+        </div>
+
+        <a class="mt-4 flex items-center gap-2 bg-[#25D366] text-white px-8 py-4 rounded-full font-label text-xs uppercase font-bold tracking-widest bounce-hover shadow-md hover:shadow-lg transition-all w-full sm:w-auto justify-center" href="https://wa.me/51936132543?text=Hola,%20deseo%20separar%20un%20cupo%20para%20el%20*Taller%20de%20Verano*." target="_blank">
+            Separar mi cupo por WhatsApp
+            <span class="material-symbols-outlined text-base">arrow_forward</span>
+        </a>
+    </div>
+
+</div>
+</section>
+
+<!-- ================= ¿POR QUÉ ELEGIRNOS? ================= -->
+<section class="py-20 px-6 md:px-12 bg-surface" id="nosotros">
+<div class="max-w-[1440px] mx-auto space-y-12">
+    <div class="text-center max-w-2xl mx-auto space-y-3" data-aos="fade-up">
+        <span class="font-label text-xs font-bold uppercase tracking-widest text-secondary">Nuestra Promesa</span>
+        <h2 class="font-headline text-3xl sm:text-5xl font-extrabold text-on-background">¿Por qué elegir El Bosque de Hans?</h2>
+        <p class="font-body text-sm text-on-surface-variant">Acompañamos a tu hijo con paciencia, amor y profesionalismo.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="flex flex-col items-center text-center gap-3 bg-surface-container-lowest p-6 rounded-3xl shadow-sm border border-outline-variant/30" data-aos="zoom-in-up" data-aos-delay="100">
+            <div class="w-16 h-16 bg-secondary-container rounded-2xl flex items-center justify-center text-on-secondary-container">
+                <span class="material-symbols-outlined text-3xl fill-icon">extension</span>
+            </div>
+            <h3 class="font-headline font-bold text-base text-on-surface">Aprendizaje Lúdico</h3>
+            <p class="font-body text-xs text-on-surface-variant leading-relaxed">Metodología basada en el juego que respeta el ritmo de desarrollo único de cada niño.</p>
+        </div>
+
+        <div class="flex flex-col items-center text-center gap-3 bg-surface-container-lowest p-6 rounded-3xl shadow-sm border border-outline-variant/30" data-aos="zoom-in-up" data-aos-delay="200">
+            <div class="w-16 h-16 bg-primary-container rounded-2xl flex items-center justify-center text-on-primary-container">
+                <span class="material-symbols-outlined text-3xl fill-icon">favorite</span>
+            </div>
+            <h3 class="font-headline font-bold text-base text-on-surface">Ambiente Cálido y Seguro</h3>
+            <p class="font-body text-xs text-on-surface-variant leading-relaxed">Infraestructura especialmente adaptada, limpia y equipada con pisos acolchados.</p>
+        </div>
+
+        <div class="flex flex-col items-center text-center gap-3 bg-surface-container-lowest p-6 rounded-3xl shadow-sm border border-outline-variant/30" data-aos="zoom-in-up" data-aos-delay="300">
+            <div class="w-16 h-16 bg-tertiary-container rounded-2xl flex items-center justify-center text-on-tertiary-container">
+                <span class="material-symbols-outlined text-3xl fill-icon">psychology</span>
+            </div>
+            <h3 class="font-headline font-bold text-base text-on-surface">Grupos Reducidos</h3>
+            <p class="font-body text-xs text-on-surface-variant leading-relaxed">Atención totalmente personalizada para potenciar lenguaje y socialización.</p>
+        </div>
+
+        <div class="flex flex-col items-center text-center gap-3 bg-surface-container-lowest p-6 rounded-3xl shadow-sm border border-outline-variant/30" data-aos="zoom-in-up" data-aos-delay="400">
+            <div class="w-16 h-16 bg-error-container rounded-2xl flex items-center justify-center text-on-error-container">
+                <span class="material-symbols-outlined text-3xl fill-icon">verified_user</span>
+            </div>
+            <h3 class="font-headline font-bold text-base text-on-surface">Maestras Calificadas</h3>
+            <p class="font-body text-xs text-on-surface-variant leading-relaxed">Docentes y guías expertas en educación inicial y estimulación temprana.</p>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- ================= GALERÍA DE MOMENTOS MÁGICOS ================= -->
+<section class="py-20 px-6 md:px-12 bg-surface-container-low rounded-3xl mx-4 md:mx-12 mb-16 overflow-hidden shadow-sm" id="galeria">
+<div class="max-w-[1440px] mx-auto space-y-10">
+    <div class="text-center max-w-2xl mx-auto space-y-3" data-aos="fade-up">
+        <span class="font-label text-xs font-bold uppercase tracking-widest text-secondary">Nuestras Instalaciones</span>
+        <h2 class="font-headline text-3xl sm:text-5xl font-extrabold text-on-background">Galería de Fotos</h2>
+        <p class="font-body text-sm text-on-surface-variant">Conoce nuestras áreas de juego, módulos de estimulación y salones en Chorrillos.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl overflow-hidden shadow-md aspect-square bounce-hover border-2 border-surface" data-aos="fade-right" data-aos-delay="100">
+            <img alt="Instalaciones El Bosque de Hans" class="w-full h-full object-cover" src="https://placehold.co/600x600/eddcff/280056?text=Imagen+Instalaciones+y+Pisos+Goma"/>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-md aspect-square bounce-hover border-2 border-surface" data-aos="zoom-in" data-aos-delay="200">
+            <img alt="Actividades de estimulación temprana" class="w-full h-full object-cover" src="https://placehold.co/600x600/a0f399/1b6d24?text=Imagen+Juegos+Sensoriales"/>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-md aspect-square bounce-hover border-2 border-surface" data-aos="fade-left" data-aos-delay="300">
+            <img alt="Taller de Mini Chef y manualidades" class="w-full h-full object-cover" src="https://placehold.co/600x600/ffd700/705e00?text=Imagen+Taller+Mini+Chef"/>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- ================= TESTIMONIOS PAPÁS ================= -->
+<section class="py-20 px-6 md:px-12 bg-tertiary-container/30 relative">
+<div class="max-w-[1440px] mx-auto space-y-12">
+    <div class="text-center max-w-2xl mx-auto space-y-3" data-aos="fade-up">
+        <span class="font-label text-xs font-bold uppercase tracking-widest text-primary">Opiniones Reales</span>
+        <h2 class="font-headline text-3xl sm:text-5xl font-extrabold text-on-background">Lo que dicen las familias</h2>
+        <p class="font-body text-sm text-on-surface-variant">Nos llena de orgullo acompañar el crecimiento y felicidad de cada niño.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-surface p-8 rounded-3xl shadow-sm border border-outline-variant/30 flex flex-col justify-between" data-aos="fade-left" data-aos-delay="100">
+            <div class="space-y-3">
+                <div class="flex text-amber-500 gap-1">
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                </div>
+                <p class="font-body text-xs text-on-surface leading-relaxed italic">"Mi hijo entra feliz todos los días. Las profesoras son un amor y se nota muchísimo el avance en su lenguaje desde las primeras semanas."</p>
+            </div>
+            <div class="pt-6 border-t border-outline-variant/20 flex items-center gap-3">
+                <div class="w-10 h-10 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container font-bold text-sm">M</div>
+                <div>
+                    <strong class="block font-headline text-sm text-on-surface">María Fernanda</strong>
+                    <span class="font-body text-[11px] text-gray-500">Mamá de Estimulación Temprana</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-surface p-8 rounded-3xl shadow-sm border border-outline-variant/30 flex flex-col justify-between" data-aos="fade-left" data-aos-delay="250">
+            <div class="space-y-3">
+                <div class="flex text-amber-500 gap-1">
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                </div>
+                <p class="font-body text-xs text-on-surface leading-relaxed italic">"Las instalaciones son seguras, coloridas y súper limpias. Me encanta el enfoque respetuoso y lúdico que tienen en Prekínder."</p>
+            </div>
+            <div class="pt-6 border-t border-outline-variant/20 flex items-center gap-3">
+                <div class="w-10 h-10 bg-primary-container rounded-full flex items-center justify-center text-on-primary-container font-bold text-sm">C</div>
+                <div>
+                    <strong class="block font-headline text-sm text-on-surface">Carlos G.</strong>
+                    <span class="font-body text-[11px] text-gray-500">Papá de Prekínder</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-surface p-8 rounded-3xl shadow-sm border border-outline-variant/30 flex flex-col justify-between" data-aos="fade-left" data-aos-delay="400">
+            <div class="space-y-3">
+                <div class="flex text-amber-500 gap-1">
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                    <span class="material-symbols-outlined fill-icon text-lg">star</span>
+                </div>
+                <p class="font-body text-xs text-on-surface leading-relaxed italic">"El taller de verano fue increíble. Mi pequeña regresaba emocionada contándome sus actividades de Mini Chef y psicomotricidad."</p>
+            </div>
+            <div class="pt-6 border-t border-outline-variant/20 flex items-center gap-3">
+                <div class="w-10 h-10 bg-tertiary-container rounded-full flex items-center justify-center text-on-tertiary-container font-bold text-sm">P</div>
+                <div>
+                    <strong class="block font-headline text-sm text-on-surface">Paola S.</strong>
+                    <span class="font-body text-[11px] text-gray-500">Mamá del Taller de Verano</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- ================= PREGUNTAS FRECUENTES (FAQ) ================= -->
+<section class="py-20 px-6 md:px-12 bg-surface" id="faq">
+<div class="max-w-3xl mx-auto space-y-8" data-aos="fade-up">
+    <div class="text-center space-y-3">
+        <span class="font-label text-xs font-bold uppercase tracking-widest text-secondary">¿Tienes Dudas?</span>
+        <h2 class="font-headline text-3xl sm:text-4xl font-extrabold text-on-background">Preguntas Frecuentes</h2>
+    </div>
+
+    <div class="space-y-4">
+        <details class="group bg-surface-container-low rounded-2xl border border-outline-variant/20 shadow-sm transition-all">
+            <summary class="flex items-center justify-between cursor-pointer p-6 font-headline font-bold text-base text-on-surface select-none">
+                <span>¿A partir de qué edad pueden ingresar los niños?</span>
+                <span class="material-symbols-outlined text-secondary transition-transform group-open:rotate-180">expand_more</span>
+            </summary>
+            <div class="px-6 pb-6 font-body text-xs text-on-surface-variant leading-relaxed border-t border-outline-variant/20 pt-4">
+                Recibimos a bebés desde los 3 meses en nuestro programa de Estimulación Temprana, y acompañamos hasta los 3 años en PreKínder y Guardería.
+            </div>
+        </details>
+
+        <details class="group bg-surface-container-low rounded-2xl border border-outline-variant/20 shadow-sm transition-all">
+            <summary class="flex items-center justify-between cursor-pointer p-6 font-headline font-bold text-base text-on-surface select-none">
+                <span>¿Dónde están ubicados y cuál es el horario de atención?</span>
+                <span class="material-symbols-outlined text-secondary transition-transform group-open:rotate-180">expand_more</span>
+            </summary>
+            <div class="px-6 pb-6 font-body text-xs text-on-surface-variant leading-relaxed border-t border-outline-variant/20 pt-4">
+                Nos encontramos en Av. Defensores del Morro 939 (2do piso), Chorrillos, Lima. Atendemos consultas y visitas previa coordinación al WhatsApp 936 132 543.
+            </div>
+        </details>
+
+        <details class="group bg-surface-container-low rounded-2xl border border-outline-variant/20 shadow-sm transition-all">
+            <summary class="flex items-center justify-between cursor-pointer p-6 font-headline font-bold text-base text-on-surface select-none">
+                <span>¿Qué incluye el Taller de Verano?</span>
+                <span class="material-symbols-outlined text-secondary transition-transform group-open:rotate-180">expand_more</span>
+            </summary>
+            <div class="px-6 pb-6 font-body text-xs text-on-surface-variant leading-relaxed border-t border-outline-variant/20 pt-4">
+                El taller incluye actividades de psicomotricidad, área cognitiva, estimulación sensorial, Ballet/Karate, Mini-chef y Manitos creativas. ¡Todos los materiales están incluidos en el pago único de S/ 450.00!
+            </div>
+        </details>
+    </div>
+</div>
+</section>
+
+<!-- ================= UBICACIÓN Y MAPA ================= -->
+<section class="py-20 px-6 md:px-12 bg-surface-container-low" id="contacto">
+<div class="max-w-[1440px] mx-auto bg-surface rounded-3xl shadow-md overflow-hidden flex flex-col lg:flex-row border border-outline-variant/20" data-aos="fade-up">
+    
+    <div class="w-full lg:w-1/2 p-8 md:p-12 flex flex-col justify-center space-y-6">
+        <div class="inline-flex items-center gap-2 text-secondary font-label text-xs uppercase font-bold tracking-wider">
+            <span class="material-symbols-outlined text-xl fill-icon">location_on</span>
+            Sede Chorrillos
+        </div>
+        <h2 class="font-headline text-3xl sm:text-5xl font-extrabold text-on-surface leading-tight">Encuéntranos en el Bosque</h2>
+        <p class="font-body text-sm text-on-surface-variant leading-relaxed">
+            Ven a conocernos y descubre el lugar perfecto para el desarrollo y diversión de tu pequeño. ¡Te esperamos con los brazos abiertos!
+        </p>
+
+        <div class="bg-surface-container-low p-4 rounded-2xl flex items-center gap-4 border border-outline-variant/30">
+            <div class="w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center text-secondary shrink-0">
+                <span class="material-symbols-outlined fill-icon text-2xl">map</span>
+            </div>
+            <div>
+                <strong class="block font-headline text-base text-on-surface">Dirección Exacta:</strong>
+                <p class="font-body text-xs text-on-surface-variant">Av. Defensores del Morro 939 (2do Piso), Chorrillos, Lima, Perú</p>
+            </div>
+        </div>
+
+        <a class="flex items-center justify-center gap-2 bg-secondary text-white px-8 py-4 rounded-full font-label text-xs font-bold uppercase tracking-widest bounce-hover shadow-md hover:shadow-lg transition-all w-full sm:w-auto self-start" href="https://maps.google.com/?q=Av.+Defensores+del+Morro+939,+Chorrillos,+Lima" target="_blank">
+            <span class="material-symbols-outlined text-base">directions</span>
+            Cómo llegar con Google Maps
+        </a>
+    </div>
+
+    <!-- Mapa Interactivo Google Maps Chorrillos -->
+    <div class="w-full lg:w-1/2 min-h-[380px] bg-surface-container-highest">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.123456789!2d-77.0250!3d-12.1800!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105b9f123456789%3A0x123456789abcdef!2sAv.%20Defensores%20del%20Morro%20939%2C%20Chorrillos%2015054!5e0!3m2!1ses!2spe!4v1650000000000!5m2!1ses!2spe" class="w-full h-full border-0 min-h-[380px]" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER COMPLETO -->
+<footer class="w-full bg-inverse-surface text-on-surface-variant font-body text-xs py-16 px-6 md:px-12">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+    
+    <div class="md:col-span-2 space-y-4">
+        <a class="flex items-center gap-3 font-headline text-2xl font-extrabold text-primary-container" href="#inicio">
+            <img src="img/logo.jpg" alt="El Bosque de Hans" class="h-16 w-20 rounded-full object-cover" />
+            El Bosque de Hans
+        </a>
+        <p class="max-w-sm text-surface-variant leading-relaxed">
+            Un espacio mágico en Chorrillos donde cada niño aprende a su ritmo mientras disfruta cada momento rodeado de cariño y seguridad.
+        </p>
+        <p class="text-surface-variant opacity-60 text-[11px] pt-2">
+            © 2026 El Bosque de Hans - Diversión y magia en cada rincón. Todos los derechos reservados.
+        </p>
+    </div>
+
+    <div class="space-y-3">
+        <h4 class="font-headline font-bold text-sm text-primary-container uppercase tracking-wider">Contacto Directo</h4>
+        <ul class="space-y-2 text-surface-variant">
+            <li>
+                <a class="hover:text-primary-container transition-colors flex items-center gap-2" href="https://wa.me/51936132543" target="_blank">
+                    <span class="material-symbols-outlined text-base">call</span>
+                    <span>WhatsApp: 936 132 543</span>
+                </a>
+            </li>
+            <li>
+                <div class="flex items-start gap-2">
+                    <span class="material-symbols-outlined text-base shrink-0 mt-0.5">location_on</span>
+                    <span>Av. Defensores del Morro 939 (2do piso), Chorrillos, Lima</span>
+                </div>
+            </li>
+            <li>
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-base shrink-0">mail</span>
+                    <span>elbosquedehans@gmail.com</span>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <div class="space-y-3">
+        <h4 class="font-headline font-bold text-sm text-primary-container uppercase tracking-wider">Síguenos en Redes</h4>
+        <div class="flex flex-col space-y-2 text-surface-variant">
+            <a class="hover:text-primary-container transition-colors flex items-center gap-2" href="https://www.facebook.com/profile.php?id=61584227055767" target="_blank">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 3.657 10.93 9 11.82V15.47H6.438v-3.397H9v-2.583c0-2.532 1.492-3.926 3.824-3.926 1.116 0 2.285.2 2.285.2v2.51h-1.288c-1.256 0-1.649.78-1.649 1.58v1.921h2.825l-.45 3.397h-2.375v8.423c5.343-.89 9-5.83 9-11.82z"/></svg>
+                <span>Facebook Oficial</span>
+            </a>
+            <a class="hover:text-primary-container transition-colors flex items-center gap-2" href="https://www.instagram.com/elbosque_de_hans" target="_blank">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 2.156 4.919 5.406.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 5.234-4.919 5.388-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.154-4.771-2.157-4.919-5.388-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-5.234 4.919-5.388 1.265-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                <span>Instagram @elbosque_de_hans</span>
+            </a>
+            <a class="hover:text-primary-container transition-colors flex items-center gap-2" href="https://www.tiktok.com/@elbosquedehans" target="_blank">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.29-2.2.35-4.51 1.78-6.26 1.34-1.65 3.39-2.65 5.51-2.73 1.09-.04 2.19.12 3.22.47v4.06c-.84-.36-1.76-.52-2.68-.45-1.02.06-2.02.48-2.74 1.21-.83.82-1.23 2.02-1.12 3.18.09 1.13.68 2.19 1.6 2.83 1.01.7 2.3.91 3.49.58 1.14-.31 2.11-1.12 2.58-2.2.32-.72.43-1.52.41-2.32-.02-3.66-.01-7.32-.01-10.98z"/></svg>
+                <span>TikTok @EL BOSQUE DE HANS</span>
+            </a>
+        </div>
+    </div>
+
+</div>
+</footer>
+
+<!-- AOS JS & Scripts -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'manual';
+    }
+
+    window.addEventListener('beforeunload', () => {
+        window.scrollTo(0, 0);
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+        window.scrollTo(0, 0);
+
+        if (typeof AOS !== 'undefined') {
+            AOS.init({
+                duration: 900,
+                once: true,
+                easing: 'ease-out-back',
+                offset: 120,
+                disable: false
+            });
+        }
+
+        // Control Menú Móvil
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (menuBtn && mobileMenu) {
+            const toggleMenu = (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                const isHidden = window.getComputedStyle(mobileMenu).display === 'none';
+                if (isHidden) {
+                    mobileMenu.style.display = 'flex';
+                    mobileMenu.classList.remove('hidden');
+                } else {
+                    mobileMenu.style.display = 'none';
+                    mobileMenu.classList.add('hidden');
+                }
+            };
+
+            menuBtn.addEventListener('click', toggleMenu);
+            menuBtn.addEventListener('touchstart', toggleMenu, { passive: false });
+
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.style.display = 'none';
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+                    mobileMenu.style.display = 'none';
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        }
+    });
+</script>
+</body>
+</html>
